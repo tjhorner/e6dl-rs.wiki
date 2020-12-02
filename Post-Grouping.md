@@ -1,4 +1,4 @@
-You can use the `--group` option to specify how you would like posts to be grouped in directories. Combined with e621's powerful search parameters, this is a powerful tool that can satisfy many scenarios, such as:
+You can use the `--group` option to specify how you would like posts to be grouped in directories. Combined with e621's search parameters, this is a powerful tool that can satisfy many scenarios, such as:
 
 - Posts from a specified artist, grouped by different tags.
 - Posts with a specified tag, grouped by pool.
